@@ -1,0 +1,76 @@
+{
+  "images": [
+    {
+      "file": "galleryimages/01-prayer.jpeg",
+      "title": "Daily Prayer at Main Temple",
+      "category": "spiritual",
+      "alt": "Group prayer session at temple"
+    },
+    {
+      "file": "galleryimages/02-meditation.jpeg",
+      "title": "Meditation Session - Morning Satsang",
+      "category": "spiritual",
+      "alt": "Meditation group in meditation hall"
+    },
+    {
+      "file": "galleryimages/03-scholarship.jpg",
+      "title": "Scholarship Awarding Ceremony",
+      "category": "education",
+      "alt": "Students receiving scholarship awards"
+    },
+    {
+      "file": "galleryimages/04-library.jpg",
+      "title": "Library Support Program for Students",
+      "category": "education",
+      "alt": "Students in library reading area"
+    },
+    {
+      "file": "galleryimages/05-healthcamp.jpg",
+      "title": "Free Health Camp - Medical Checkups",
+      "category": "health",
+      "alt": "Medical professionals conducting health checkups"
+    },
+    {
+      "file": "galleryimages/06-ayurveda.jpg",
+      "title": "Ayurvedic Medicine Center",
+      "category": "health",
+      "alt": "Ayurvedic treatment center"
+    },
+    {
+      "file": "galleryimages/07-annadanam.jfif",
+      "title": "Food Distribution Program (Annadanam)",
+      "category": "social",
+      "alt": "Community members receiving food"
+    },
+    {
+      "file": "galleryimages/08-community.jpg",
+      "title": "Community Gathering & Support",
+      "category": "social",
+      "alt": "Community members gathered together"
+    },
+    {
+      "file": "galleryimages/09-treeplanting.jpg",
+      "title": "Tree Planting Drive",
+      "category": "environment",
+      "alt": "Volunteers planting trees"
+    },
+    {
+      "file": "galleryimages/10-agriculture.jpg",
+      "title": "Rural Agricultural Support",
+      "category": "environment",
+      "alt": "Agricultural training in rural area"
+    },
+    {
+      "file": "galleryimages/11-festival.jpg",
+      "title": "Annual Festival Celebration",
+      "category": "spiritual",
+      "alt": "Festival celebration with crowds"
+    },
+    {
+      "file": "galleryimages/12-workshop.jpg",
+      "title": "Educational Workshop",
+      "category": "education",
+      "alt": "Educational workshop session"
+    }
+  ]
+}

@@ -46,102 +46,52 @@
       <div class="container">
         <h2>Our Work in Pictures</h2>
 
-        <div style="margin-bottom: 3rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+        <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; align-items: center;">
           <button class="btn btn-secondary" data-filter="all" style="cursor: pointer;">All</button>
           <button class="btn btn-secondary" data-filter="spiritual" style="cursor: pointer;">Spiritual</button>
           <button class="btn btn-secondary" data-filter="education" style="cursor: pointer;">Education</button>
           <button class="btn btn-secondary" data-filter="health" style="cursor: pointer;">Health</button>
           <button class="btn btn-secondary" data-filter="social" style="cursor: pointer;">Social Welfare</button>
           <button class="btn btn-secondary" data-filter="environment" style="cursor: pointer;">Environment</button>
+          <button id="start-slideshow" class="btn btn-primary" style="cursor: pointer;">▶ Start Slideshow</button>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
-          <figure class="gallery-item" data-category="spiritual">
-            <div class="card-image" style="background: linear-gradient(135deg, #D4A574, #E8C4A0); height: 250px;">
-              🕉️
-            </div>
-            <figcaption>Daily Prayer at Main Temple</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="spiritual">
-            <div class="card-image" style="background: linear-gradient(135deg, #D4A574, #E8C4A0); height: 250px;">
-              🧘
-            </div>
-            <figcaption>Meditation Session - Morning Satsang</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="education">
-            <div class="card-image" style="background: linear-gradient(135deg, #2D5016, #65A30D); height: 250px;">
-              📚
-            </div>
-            <figcaption>Scholarship Awarding Ceremony</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="education">
-            <div class="card-image" style="background: linear-gradient(135deg, #2D5016, #65A30D); height: 250px;">
-              ✏️
-            </div>
-            <figcaption>Library Support Program for Students</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="health">
-            <div class="card-image" style="background: linear-gradient(135deg, #1E3A8A, #3B82F6); height: 250px;">
-              🏥
-            </div>
-            <figcaption>Free Health Camp - Medical Checkups</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="health">
-            <div class="card-image" style="background: linear-gradient(135deg, #1E3A8A, #3B82F6); height: 250px;">
-              💊
-            </div>
-            <figcaption>Ayurvedic Medicine Center</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="social">
-            <div class="card-image" style="background: linear-gradient(135deg, #7C3AED, #A78BFA); height: 250px;">
-              ❤️
-            </div>
-            <figcaption>Food Distribution Program (Annadanam)</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="social">
-            <div class="card-image" style="background: linear-gradient(135deg, #7C3AED, #A78BFA); height: 250px;">
-              👨‍👩‍👧‍👦
-            </div>
-            <figcaption>Community Gathering & Support</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="environment">
-            <div class="card-image" style="background: linear-gradient(135deg, #EA580C, #FB923C); height: 250px;">
-              🌳
-            </div>
-            <figcaption>Tree Planting Drive</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="environment">
-            <div class="card-image" style="background: linear-gradient(135deg, #EA580C, #FB923C); height: 250px;">
-              🌱
-            </div>
-            <figcaption>Rural Agricultural Support</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="spiritual">
-            <div class="card-image" style="background: linear-gradient(135deg, #D4A574, #E8C4A0); height: 250px;">
-              🎉
-            </div>
-            <figcaption>Annual Festival Celebration</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-category="education">
-            <div class="card-image" style="background: linear-gradient(135deg, #2D5016, #65A30D); height: 250px;">
-              👨‍🏫
-            </div>
-            <figcaption>Educational Workshop</figcaption>
-          </figure>
+        <div id="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+          <!-- Gallery items will be loaded here by JavaScript -->
         </div>
       </div>
     </section>
+
+    <!-- Slideshow Modal -->
+    <div id="slideshow-modal" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.95); z-index: 1000; padding: 2rem;">
+      <div style="display: flex; flex-direction: column; height: 100%; max-width: 90vw; margin: 0 auto;">
+        
+        <!-- Close Button -->
+        <button id="close-slideshow" style="position: absolute; top: 1rem; right: 2rem; background: none; border: none; color: white; font-size: 2rem; cursor: pointer; z-index: 1001;">&times;</button>
+
+        <!-- Main Image Display -->
+        <div style="flex: 1; display: flex; align-items: center; justify-content: center; margin-bottom: 2rem; overflow: hidden;">
+          <img id="slideshow-image" src="" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px;">
+        </div>
+
+        <!-- Image Caption -->
+        <div style="text-align: center; color: white; margin-bottom: 2rem;">
+          <h3 id="slideshow-caption" style="margin: 0; font-size: 1.5rem;"></h3>
+          <p id="image-counter" style="margin: 0.5rem 0 0 0; color: #aaa;">Image 1 of 12</p>
+        </div>
+
+        <!-- Controls -->
+        <div style="display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;">
+          <button id="prev-btn" class="btn btn-primary" style="cursor: pointer;">◀ Previous</button>
+          <button id="play-pause-btn" class="btn btn-primary" style="cursor: pointer;">⏸ Pause</button>
+          <button id="next-btn" class="btn btn-primary" style="cursor: pointer;">Next ▶</button>
+        </div>
+
+        <!-- Thumbnail Strip -->
+        <div id="thumbnail-strip" style="display: flex; gap: 0.5rem; margin-top: 2rem; overflow-x: auto; justify-content: center; padding-bottom: 1rem;">
+        </div>
+      </div>
+    </div>
 
     <section class="alt" id="gallery-cta">
       <div class="container" style="text-align: center;">
@@ -208,19 +158,279 @@
 
   <script src="../js/script.js"></script>
   <script>
-    // Gallery filtering
-    document.querySelectorAll('[data-filter]').forEach(button => {
-      button.addEventListener('click', function () {
-        const filter = this.getAttribute('data-filter');
-        document.querySelectorAll('.gallery-item').forEach(item => {
-          if (filter === 'all' || item.getAttribute('data-category') === filter) {
-            item.style.display = 'block';
+    let galleryData = [];
+    let currentIndex = 0;
+    let isPlaying = true;
+    let slideshowInterval;
+    let currentFilter = 'all';
+    let filteredImages = [];
+
+    // Slideshow Elements
+    const modal = document.getElementById('slideshow-modal');
+    const image = document.getElementById('slideshow-image');
+    const caption = document.getElementById('slideshow-caption');
+    const counter = document.getElementById('image-counter');
+    const startBtn = document.getElementById('start-slideshow');
+    const closeBtn = document.getElementById('close-slideshow');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    const playPauseBtn = document.getElementById('play-pause-btn');
+    const thumbnailStrip = document.getElementById('thumbnail-strip');
+    const galleryGrid = document.getElementById('gallery-grid');
+
+    // Load gallery images from JSON
+    async function loadGallery() {
+      try {
+        const response = await fetch('../images/images.json');
+        if (!response.ok) throw new Error('Failed to load gallery: ' + response.statusText);
+        const data = await response.json();
+        galleryData = data.images;
+        console.log('Loaded gallery data:', galleryData);
+        console.log('Number of images:', galleryData.length);
+        filteredImages = [...galleryData];
+        renderGalleryGrid();
+        initializeFiltering();
+      } catch (error) {
+        console.error('Gallery Loading Error:', error);
+        console.error('Error details:', error.message);
+        galleryGrid.innerHTML = '<p style="grid-column: 1/-1; text-align: center; color: #666;">Error: ' + error.message + '</p>';
+      }
+    }
+
+    // Render gallery grid with loaded images
+    function renderGalleryGrid() {
+      galleryGrid.innerHTML = '';
+      console.log('Rendering ' + galleryData.length + ' images');
+      
+      if (galleryData.length === 0) {
+        galleryGrid.innerHTML = '<p style="grid-column: 1/-1; text-align: center; color: #f00;">No images loaded from JSON!</p>';
+        return;
+      }
+      
+      galleryData.forEach((img, index) => {
+        console.log(`Creating image ${index + 1}: ${img.file}`);
+        const figure = document.createElement('figure');
+        figure.className = 'gallery-item';
+        figure.setAttribute('data-category', img.category);
+        figure.style.cursor = 'pointer';
+        
+        const imgDiv = document.createElement('div');
+        imgDiv.className = 'card-image';
+        imgDiv.style.cssText = 'height: 200px; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #f0f0f0;';
+        
+        const imgElement = document.createElement('img');
+        imgElement.src = `../images/${img.file}`;
+        imgElement.alt = img.alt;
+        imgElement.style.cssText = 'width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;';
+        
+        // Debug image loading
+        imgElement.addEventListener('load', () => {
+          console.log(`✓ Image loaded: ${img.file}`);
+        });
+        imgElement.addEventListener('error', () => {
+          console.error(`✗ Failed to load: ${img.file} (tried: ../images/${img.file})`);
+          imgDiv.style.background = '#ffcccc';
+          imgDiv.innerHTML = '❌ Image not found';
+        });
+        
+        imgDiv.appendChild(imgElement);
+        
+        const figcaption = document.createElement('figcaption');
+        figcaption.textContent = img.title;
+        figcaption.style.marginTop = '0.5rem';
+        
+        figure.appendChild(imgDiv);
+        figure.appendChild(figcaption);
+        
+        figure.addEventListener('click', () => {
+          currentIndex = filteredImages.findIndex(f => f.file === img.file);
+          openSlideshow();
+        });
+        
+        figure.addEventListener('mouseenter', () => {
+          imgElement.style.transform = 'scale(1.05)';
+        });
+        
+        figure.addEventListener('mouseleave', () => {
+          imgElement.style.transform = 'scale(1)';
+        });
+        
+        galleryGrid.appendChild(figure);
+      });
+    }
+
+    // Initialize filtering
+    function initializeFiltering() {
+      document.querySelectorAll('[data-filter]').forEach(button => {
+        button.addEventListener('click', function () {
+          const filter = this.getAttribute('data-filter');
+          currentFilter = filter;
+          
+          if (filter === 'all') {
+            filteredImages = [...galleryData];
           } else {
-            item.style.display = 'none';
+            filteredImages = galleryData.filter(img => img.category === filter);
           }
+
+          document.querySelectorAll('.gallery-item').forEach(item => {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.style.display = 'block';
+            } else {
+              item.style.display = 'none';
+            }
+          });
         });
       });
+    }
+
+    // Open Slideshow
+    function openSlideshow() {
+      modal.style.display = 'flex';
+      currentIndex = Math.max(0, currentIndex);
+      isPlaying = true;
+      displayImage();
+      createThumbnails();
+      startAutoPlay();
+      updatePlayPauseButton();
+    }
+
+    // Close Slideshow
+    closeBtn.addEventListener('click', closeSlideshow);
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeSlideshow();
     });
+
+    function closeSlideshow() {
+      modal.style.display = 'none';
+      clearInterval(slideshowInterval);
+    }
+
+    // Display Current Image
+    function displayImage() {
+      if (filteredImages.length === 0) return;
+      
+      const current = filteredImages[currentIndex];
+      image.src = `../images/${current.file}`;
+      image.alt = current.alt;
+      caption.textContent = current.title;
+      counter.textContent = `Image ${currentIndex + 1} of ${filteredImages.length}`;
+      
+      document.querySelectorAll('.slideshow-thumbnail').forEach(thumb => {
+        thumb.style.opacity = '0.5';
+      });
+      const activeThumbnail = document.querySelector(`[data-index="${currentIndex}"]`);
+      if (activeThumbnail) {
+        activeThumbnail.style.opacity = '1';
+        activeThumbnail.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+    }
+
+    // Create Thumbnail Strip
+    function createThumbnails() {
+      thumbnailStrip.innerHTML = '';
+      filteredImages.forEach((img, index) => {
+        const thumb = document.createElement('div');
+        thumb.className = 'slideshow-thumbnail';
+        thumb.setAttribute('data-index', index);
+        thumb.style.cssText = `
+          width: 60px;
+          height: 60px;
+          cursor: pointer;
+          background: rgba(255,255,255,0.1);
+          border: 2px solid transparent;
+          border-radius: 4px;
+          opacity: ${index === currentIndex ? '1' : '0.5'};
+          transition: all 0.3s ease;
+          overflow: hidden;
+          flex-shrink: 0;
+        `;
+        
+        const thumbImg = document.createElement('img');
+        thumbImg.src = `../images/${img.file}`;
+        thumbImg.alt = img.alt;
+        thumbImg.style.cssText = 'width: 100%; height: 100%; object-fit: cover;';
+        
+        thumb.appendChild(thumbImg);
+        
+        thumb.addEventListener('click', () => {
+          currentIndex = index;
+          displayImage();
+        });
+        thumb.addEventListener('mouseenter', () => {
+          thumb.style.background = 'rgba(255,255,255,0.2)';
+          thumb.style.borderColor = 'rgba(255,255,255,0.5)';
+        });
+        thumb.addEventListener('mouseleave', () => {
+          thumb.style.background = 'rgba(255,255,255,0.1)';
+          thumb.style.borderColor = 'transparent';
+        });
+        thumbnailStrip.appendChild(thumb);
+      });
+    }
+
+    // Navigation
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + filteredImages.length) % filteredImages.length;
+      displayImage();
+      restartAutoPlay();
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % filteredImages.length;
+      displayImage();
+      restartAutoPlay();
+    });
+
+    // Play/Pause
+    playPauseBtn.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      updatePlayPauseButton();
+      if (isPlaying) {
+        startAutoPlay();
+      } else {
+        clearInterval(slideshowInterval);
+      }
+    });
+
+    function updatePlayPauseButton() {
+      playPauseBtn.textContent = isPlaying ? '⏸ Pause' : '▶ Play';
+    }
+
+    // Auto Play
+    function startAutoPlay() {
+      clearInterval(slideshowInterval);
+      if (isPlaying) {
+        slideshowInterval = setInterval(() => {
+          currentIndex = (currentIndex + 1) % filteredImages.length;
+          displayImage();
+        }, 4000);
+      }
+    }
+
+    function restartAutoPlay() {
+      if (isPlaying) {
+        startAutoPlay();
+      }
+    }
+
+    // Keyboard Navigation
+    document.addEventListener('keydown', (e) => {
+      if (modal.style.display !== 'flex') return;
+      if (e.key === 'ArrowLeft') prevBtn.click();
+      if (e.key === 'ArrowRight') nextBtn.click();
+      if (e.key === ' ') { e.preventDefault(); playPauseBtn.click(); }
+      if (e.key === 'Escape') closeSlideshow();
+    });
+
+    // Start Slideshow Button
+    startBtn.addEventListener('click', () => {
+      currentIndex = 0;
+      filteredImages = currentFilter === 'all' ? [...galleryData] : galleryData.filter(img => img.category === currentFilter);
+      openSlideshow();
+    });
+
+    // Initialize gallery on page load
+    loadGallery();
   </script>
 </body>
 
