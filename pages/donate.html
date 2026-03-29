@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate - The Trust</title>
+  <meta name="description"
+    content="Support The Trust's mission through donations. Your contribution helps us serve communities in need.">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="header-top">
+      <p>🙏 Serving humanity with compassion and wisdom</p>
+    </div>
+    <div class="header-content">
+      <div class="logo">The Trust</div>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="programs.html">Programs</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="donate.html" class="btn btn-primary">💝 Donate</a>
+        <a href="volunteer.html" class="btn btn-secondary">🤝 Volunteer</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <h1>Support Our Mission</h1>
+        <p>Your generosity makes a real difference in the lives of those we serve</p>
+      </div>
+    </section>
+
+    <section id="donation-info">
+      <div class="container">
+        <h2>Make a Donation</h2>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 3rem;">
+          <div>
+            <h3>What Your Donation Supports</h3>
+            <ul class="features-list">
+              <li><strong>₹500:</strong> Provides one meal for a needy child</li>
+              <li><strong>₹1,000:</strong> Supports one student's educational needs for a month</li>
+              <li><strong>₹2,000:</strong> Provides medical assistance to a patient</li>
+              <li><strong>₹5,000:</strong> Supports a yoga/meditation class for 50 people</li>
+              <li><strong>₹10,000:</strong> Provides scholarship for one deserving student</li>
+              <li><strong>₹50,000:</strong> Sponsors monthly rural development activities</li>
+              <li><strong>₹1,00,000+:</strong> Funds major program expansions</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Why Donate to The Trust?</h3>
+            <ul class="features-list">
+              <li>Transparent and accountable organization</li>
+              <li>Direct impact on communities in need</li>
+              <li>Tax-deductible donations (80G exemption)</li>
+              <li>Detailed impact reports and annual statements</li>
+              <li>No administrative overhead - funds go to programs</li>
+              <li>Service without profit motivation</li>
+              <li>Registered and recognized charitable organization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="donation-form">
+      <div class="container">
+        <div style="max-width: 600px; margin: 0 auto;">
+          <h2 style="text-align: center;">Online Donation Form</h2>
+
+          <form>
+            <div class="form-group">
+              <label for="donor-name" class="required">Full Name</label>
+              <input type="text" id="donor-name" name="donor-name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="donor-email" class="required">Email Address</label>
+              <input type="email" id="donor-email" name="donor-email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="donor-phone">Phone Number</label>
+              <input type="tel" id="donor-phone" name="donor-phone" placeholder="+91-XXXXXXXXXX">
+            </div>
+
+            <div class="form-group">
+              <label for="donation-type" class="required">Donation Type</label>
+              <select id="donation-type" name="donation-type" required>
+                <option value="">Select donation type...</option>
+                <option value="onetime">One-Time Donation</option>
+                <option value="monthly">Monthly Recurring</option>
+                <option value="quarterly">Quarterly</option>
+                <option value="annual">Annual</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="donation-amount" class="required">Donation Amount (₹)</label>
+              <input type="number" id="donation-amount" name="donation-amount" min="100" placeholder="Enter amount"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="purpose">Donation Purpose (Optional)</label>
+              <select id="purpose" name="purpose">
+                <option value="">General Fund</option>
+                <option value="education">Education Programs</option>
+                <option value="spiritual">Spiritual Programs</option>
+                <option value="health">Health & Wellness</option>
+                <option value="social">Social Welfare</option>
+                <option value="rural">Rural Development</option>
+                <option value="environment">Environmental Programs</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="payment-method" class="required">Payment Method</label>
+              <select id="payment-method" name="payment-method" required>
+                <option value="">Select payment method...</option>
+                <option value="card">Credit/Debit Card</option>
+                <option value="upi">UPI</option>
+                <option value="netbanking">Net Banking</option>
+                <option value="bank-transfer">Bank Transfer</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>
+                <input type="checkbox" name="receipt" checked>
+                I want a receipt for my donation
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label>
+                <input type="checkbox" name="newsletter">
+                Subscribe to our newsletter for updates
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">
+              Proceed to Payment
+            </button>
+          </form>
+
+          <p style="text-align: center; color: var(--text-light); margin-top: 2rem; font-size: 0.9rem;">
+            Your payment will be processed securely. All donations are confidential and tax-deductible.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="other-ways">
+      <div class="container">
+        <h2>Other Ways to Support</h2>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-image">💳</div>
+            <div class="card-content">
+              <h3>Bank Transfer</h3>
+              <p><strong>Account Name:</strong> The Trust<br>
+                <strong>Account Number:</strong> [Your Bank Account]<br>
+                <strong>IFSC Code:</strong> [Your IFSC Code]<br>
+                <strong>Bank:</strong> [Your Bank Name]<br><br>
+                Send account holder name & email for receipt</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">📧</div>
+            <div class="card-content">
+              <h3>Cheque / DD</h3>
+              <p><strong>Draw Cheque/DD in favor of:</strong> The Trust<br><br>
+                Send to:<br>
+                The Trust Headquarters<br>
+                [Your Address]<br>
+                [City, State]<br>
+                Mention contact number</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">🏢</div>
+            <div class="card-content">
+              <h3>Corporate Partnerships</h3>
+              <p>Interested in supporting our mission through corporate giving?<br><br>
+                We offer CSR partnership opportunities aligned with our programs.<br><br>
+                <strong>Contact:</strong> partnerships@thetrust.example.com</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">🎁</div>
+            <div class="card-content">
+              <h3>Gift in Will</h3>
+              <p>Leave a lasting legacy through a charitable bequest.<br><br>
+                Support our mission for generations to come.<br><br>
+                <strong>Contact:</strong> info@thetrust.example.com for details</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">🤝</div>
+            <div class="card-content">
+              <h3>Become a Sponsor</h3>
+              <p>Sponsor specific programs or beneficiaries:<br>
+                • Sponsor a student (₹50,000/year)<br>
+                • Sponsor a health camp (₹25,000)<br>
+                • Sponsor a rural project<br><br>
+                Contact us for details</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">🛍️</div>
+            <div class="card-content">
+              <h3>Shop & Donate</h3>
+              <p>Use Amazon Smile or other partner platforms to donate a percentage of purchases to The Trust.<br><br>
+                <strong>No extra cost to you!</strong><br><br>
+                Just shop normally and we receive support</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="tax-info">
+      <div class="container">
+        <h2>Tax Benefits</h2>
+
+        <div style="max-width: 900px; margin: 0 auto;">
+          <h3>Section 80G Exemption</h3>
+          <p>The Trust qualifies for Section 80G of the Income Tax Act. Donations are eligible for tax deduction up to
+            50% of your taxable income (or 100% for specific donations).</p>
+
+          <h3>How to Get Tax Deduction</h3>
+          <ul class="features-list">
+            <li>Get a donation receipt with Registration Number</li>
+            <li>File your Income Tax Return online (ITR or offline)</li>
+            <li>Claim the deduction in Schedule 80G</li>
+            <li>Keep donation receipts and bank statements for verification</li>
+          </ul>
+
+          <h3>PAN & Registration Details</h3>
+          <p><strong>PAN:</strong> [Your PAN Number]<br>
+            <strong>Trust Deed Registration:</strong> [Registration Number]<br>
+            <strong>80G Exemption:</strong> [Exemption Number]<br>
+            <strong>FCRA (if applicable):</strong> [FCRA Number]</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact-section">
+      <div class="container" style="text-align: center;">
+        <h2>Your Impact</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 2rem;">See the difference your donation makes</p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-content" style="text-align: center;">
+              <h3 style="font-size: 2rem; color: var(--primary-color);">10,000+</h3>
+              <p>Community members helped</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-content" style="text-align: center;">
+              <h3 style="font-size: 2rem; color: var(--primary-color);">500+</h3>
+              <p>Students supported</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-content" style="text-align: center;">
+              <h3 style="font-size: 2rem; color: var(--primary-color);">50+</h3>
+              <p>Villages served</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="faq-donor">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+          <details style="margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+            <summary style="cursor: pointer; font-weight: 600; color: var(--accent-color);">Is my donation secure?
+            </summary>
+            <p style="margin-top: 1rem;">Yes, all online donations are processed through secure payment gateways with
+              SSL encryption.</p>
+          </details>
+
+          <details style="margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+            <summary style="cursor: pointer; font-weight: 600; color: var(--accent-color);">Do I get a receipt?
+            </summary>
+            <p style="margin-top: 1rem;">Yes, you will receive an email receipt with tax details for all donations.</p>
+          </details>
+
+          <details style="margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+            <summary style="cursor: pointer; font-weight: 600; color: var(--accent-color);">Can I cancel my recurring
+              donation?
+            </summary>
+            <p style="margin-top: 1rem;">Yes, you can cancel recurring donations anytime by contacting our support
+              team.</p>
+          </details>
+
+          <details style="margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+            <summary style="cursor: pointer; font-weight: 600; color: var(--accent-color);">How are funds used?
+            </summary>
+            <p style="margin-top: 1rem;">All funds are directed to programs. We maintain complete transparency with
+              annual impact reports.</p>
+          </details>
+
+          <details style="margin-bottom: 1rem;">
+            <summary style="cursor: pointer; font-weight: 600; color: var(--accent-color);">Can I donate anonymously?
+            </summary>
+            <p style="margin-top: 1rem;">Yes, you can opt for an anonymous donation. Contact us for details.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>The Trust</h3>
+          <p>Dedicated to serving humanity through spiritual growth, education, health, and social welfare.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" aria-label="Facebook">f</a>
+            <a href="https://twitter.com" aria-label="Twitter">𝕏</a>
+            <a href="https://instagram.com" aria-label="Instagram">📷</a>
+            <a href="https://youtube.com" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="about.html">About Us</a>
+          <a href="programs.html">Programs</a>
+          <a href="events.html">Events</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-section">
+          <h3>Get Involved</h3>
+          <a href="donate.html">Donate</a>
+          <a href="volunteer.html">Volunteer</a>
+          <a href="awards.html">Scholarships & Awards</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>📍 The Trust Headquarters<br>
+            Address: [Your Address Here]<br>
+            📞 Phone: +91-XXXXX-XXXXX<br>
+            📧 Email: info@thetrust.example.com<br>
+            🕐 Hours: 9 AM - 6 PM (Mon-Sat)
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 The Trust. All rights reserved. | <a href="#">Privacy</a> | <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+
+</html>

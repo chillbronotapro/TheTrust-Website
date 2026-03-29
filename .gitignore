@@ -1,0 +1,28 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+
+# Build/Temp
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System
+.sass-cache/
+.cache/
